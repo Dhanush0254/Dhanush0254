@@ -1,7 +1,10 @@
+import concurrent.futures
 import json
 import os
 import re
+import urllib.error
 import urllib.request
+from datetime import datetime, timezone
 from pathlib import Path
 
 OWNER = os.environ.get("GITHUB_OWNER", "Dhanush0254")
@@ -21,7 +24,6 @@ def fetch_public_repos() -> list[dict]:
     req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=20) as resp:
         data = json.loads(resp.read().decode("utf-8"))
-    # Strictly public, non-profile repos
     return [r for r in data if not r.get("private") and r.get("name", "").lower() != OWNER.lower()]
 
 
@@ -40,17 +42,46 @@ def detect_platform(url: str) -> str:
 
 def platform_badge(platform: str, url: str) -> str:
     styles = {
-        "Vercel": ("Vercel", "000000", "vercel"),
-        "Render": ("Render", "46E3B7", "render"),
-        "GitHub Pages": ("Pages", "222222", "githubpages"),
-        "Netlify": ("Netlify", "00C7B7", "netlify"),
-        "Other": ("Live", "238636", ""),
+        "Vercel": ("Vercel", "000000", "vercel", "white"),
+        "Render": ("Render", "46E3B7", "render", "black"),
+        "GitHub Pages": ("Pages", "222222", "githubpages", "white"),
+        "Netlify": ("Netlify", "00C7B7", "netlify", "white"),
+        "Other": ("Live", "238636", "", "white"),
     }
-    label, color, logo = styles.get(platform, styles["Other"])
-    logo_part = f"&logo={logo}&logoColor=white" if logo else ""
-    if platform == "Render":
-        logo_part = f"&logo={logo}&logoColor=black"
+    label, color, logo, logo_color = styles.get(platform, styles["Other"])
+    logo_part = f"&logo={logo}&logoColor={logo_color}" if logo else ""
     return f"[![{label}](https://img.shields.io/badge/{label}-{color}?style=flat-square{logo_part})]({url})"
+
+
+def check_url_status(entry: tuple[str, str, str, str]) -> dict:
+    name, plat, url, desc = entry
+    req = urllib.request.Request(
+        url,
+        method="GET",
+        headers={"User-Agent": "Mozilla/5.0 (compatible; GitHub-Profile-Status-Check)"},
+    )
+    timeout_s = 25 if plat == "Render" else 15
+    try:
+        with urllib.request.urlopen(req, timeout=timeout_s) as resp:
+            code = resp.status
+            if 200 <= code < 400:
+                return {"name": name, "plat": plat, "url": url, "desc": desc, "label": "Online", "color": "2EA043", "up": True}
+            return {"name": name, "plat": plat, "url": url, "desc": desc, "label": f"HTTP {code}", "color": "D29922", "up": False}
+    except urllib.error.HTTPError as e:
+        if e.code in (401, 403, 429):
+            return {"name": name, "plat": plat, "url": url, "desc": desc, "label": "Reachable", "color": "9E6A03", "up": True}
+        if e.code in (502, 503, 504) and plat == "Render":
+            return {"name": name, "plat": plat, "url": url, "desc": desc, "label": "Sleeping", "color": "D29922", "up": False}
+        return {"name": name, "plat": plat, "url": url, "desc": desc, "label": f"HTTP {e.code}", "color": "DA3633", "up": False}
+    except Exception:
+        if plat == "Render":
+            return {"name": name, "plat": plat, "url": url, "desc": desc, "label": "Sleeping", "color": "D29922", "up": False}
+        return {"name": name, "plat": plat, "url": url, "desc": desc, "label": "Offline", "color": "DA3633", "up": False}
+
+
+def status_badge(label: str, color: str) -> str:
+    safe_label = label.replace("-", "--").replace(" ", "_")
+    return f"![{label}](https://img.shields.io/badge/{safe_label}-{color}?style=flat-square)"
 
 
 def truncate(text: str, limit: int = 95) -> str:
@@ -60,30 +91,74 @@ def truncate(text: str, limit: int = 95) -> str:
     return clean[: limit - 1].rstrip() + "…"
 
 
+def count_badge(label: str, count: int, total_up: int, color: str, logo: str = "", logo_color: str = "white") -> str:
+    msg = f"{total_up}%2F{count}_up" if count > 0 else "0"
+    safe_label = label.replace("-", "--").replace(" ", "_")
+    logo_part = f"&logo={logo}&logoColor={logo_color}" if logo else ""
+    return f"![{label}](https://img.shields.io/badge/{safe_label}-{msg}-{color}?style=for-the-badge{logo_part})"
+
+
 def build_live_section(repos: list[dict]) -> str:
-    entries = [("Portfolio", "Netlify", PORTFOLIO_URL, "Personal developer portfolio website")]
+    raw_entries = [("Portfolio", "Netlify", PORTFOLIO_URL, "Personal developer portfolio website")]
     for r in repos:
         home = (r.get("homepage") or "").strip()
         if not home or not home.startswith(("http://", "https://")):
             continue
         plat = detect_platform(home)
-        entries.append((r["name"], plat, home, truncate(r.get("description") or "", 80)))
+        raw_entries.append((r["name"], plat, home, truncate(r.get("description") or "", 72)))
 
     order = {"Vercel": 0, "Render": 1, "GitHub Pages": 2, "Netlify": 3, "Other": 4}
-    entries.sort(key=lambda x: (order.get(x[1], 9), x[0].lower()))
+    raw_entries.sort(key=lambda x: (order.get(x[1], 9), x[0].lower()))
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
+        results = list(ex.map(check_url_status, raw_entries))
+
+    # Counts per platform
+    plat_counts: dict[str, tuple[int, int]] = {}
+    for plat in ("Vercel", "Render", "GitHub Pages", "Netlify", "Other"):
+        subset = [x for x in results if x["plat"] == plat]
+        if subset:
+            plat_counts[plat] = (len(subset), sum(1 for x in subset if x["up"]))
+
+    total = len(results)
+    total_up = sum(1 for x in results if x["up"])
+    now_str = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    safe_now = now_str.replace("-", "--").replace(" ", "_").replace(":", "%3A")
+    overall_color = "2EA043" if total_up == total else ("D29922" if total_up > 0 else "DA3633")
+
+    summary_badges = [
+        f"![Total](https://img.shields.io/badge/Total_Live-{total_up}%2F{total}_Up-{overall_color}?style=for-the-badge)",
+    ]
+    if "Vercel" in plat_counts:
+        summary_badges.append(count_badge("Vercel", *plat_counts["Vercel"], "000000", "vercel", "white"))
+    if "Render" in plat_counts:
+        summary_badges.append(count_badge("Render", *plat_counts["Render"], "46E3B7", "render", "black"))
+    if "GitHub Pages" in plat_counts:
+        summary_badges.append(count_badge("Pages", *plat_counts["GitHub Pages"], "222222", "githubpages", "white"))
+    if "Netlify" in plat_counts:
+        summary_badges.append(count_badge("Netlify", *plat_counts["Netlify"], "00C7B7", "netlify", "white"))
+    if "Other" in plat_counts:
+        summary_badges.append(count_badge("Other", *plat_counts["Other"], "58A6FF"))
 
     lines = [
-        "> Auto-synced from every public repo's **About → Website** field via GitHub Actions. Set a Vercel, Render, or Pages URL on any public repo and it shows up here automatically.",
+        '<div align="center">',
         "",
-        "| Project | Platform | Overview | Open |",
-        "| --- | --- | --- | :---: |",
+        " ".join(summary_badges),
+        "",
+        f"![Last Checked](https://img.shields.io/badge/Last_Checked-{safe_now}-58A6FF?style=flat-square)",
+        "",
+        "</div>",
+        "",
+        "> Auto-checked daily via GitHub Actions from every **public** repo's **About → Website** field. Set a Vercel, Render, GitHub Pages, or Netlify URL on any public repo and it appears here with live status automatically.",
+        "",
+        "| Project | Platform | Overview | Status | Open |",
+        "| --- | --- | --- | :---: | :---: |",
     ]
-    for name, plat, url, desc in entries:
-        if name == "Portfolio":
-            proj_cell = "**Portfolio**"
-        else:
-            proj_cell = f"[**{name}**](https://github.com/{OWNER}/{name})"
-        lines.append(f"| {proj_cell} | {plat} | {desc} | {platform_badge(plat, url)} |")
+    for item in results:
+        proj_cell = "**Portfolio**" if item["name"] == "Portfolio" else f"[**{item['name']}**](https://github.com/{OWNER}/{item['name']})"
+        lines.append(
+            f"| {proj_cell} | {item['plat']} | {item['desc']} | {status_badge(item['label'], item['color'])} | {platform_badge(item['plat'], item['url'])} |"
+        )
     return "\n".join(lines)
 
 
