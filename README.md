@@ -18,17 +18,21 @@
 ## 🧑‍💻 `who am i`
 
 ```yaml
-┌────────────────────────────────────────────────────────────────────────┐
-│                                                                        │
-│   name       :  Dhanush A                                              │
-│   role       :  Full Stack · GenAI Engineer · Game Developer           │
-│   education  :  B.Tech Computer Science & Engineering (2023–2027)      │
-│   location   :  Hyderabad, India                                       │
-│   experience :  Full Stack Dev Intern @ Ament Capital (Feb–May 2026)   │
-│   certified  :  Salesforce Agentforce Specialist                       │
-│   status     :  Open to Full Stack / GenAI / Backend roles             │
-│                                                                        │
-└────────────────────────────────────────────────────────────────────────┘
+┌───────────────────────────────────────────────────────────────────────────┐
+│                                                                           │
+│   name       :  Dhanush A                                                 │
+│   role       :  Full Stack Developer · GenAI Engineer                     │
+│   education  :  B.Tech CSE, TKRCET (2023–2027) · CGPA 8.51/10             │
+│   location   :  Hyderabad, India                                          │
+│   experience :  Quinite Technologies / Onward CRM (Full Stack Intern)     │
+│                 SmaranAI (Jr. Full Stack & GenAI Intern)                  │
+│                 Ament Capital / Shiftly (Frontend Intern, Feb–May 2026)   │
+│   certified  :  Salesforce Agentforce Specialist (2025)                   │
+│                 Full Stack Web Dev (MERN) — Web Stack Academy (2024)      │
+│   learning   :  Django & Django REST Framework                            │
+│   status     :  Open to Full Stack / GenAI / Backend roles                │
+│                                                                           │
+└───────────────────────────────────────────────────────────────────────────┘
 ```
 
 <br/>
@@ -299,7 +303,7 @@ All **19 public project repositories** on this account (plus this profile repo).
 
 <div align="center">
 
-[![NxtWave Profile](https://img.shields.io/badge/NxtWave-234%2B_Problems_Solved-0075FF?style=for-the-badge&logo=databricks&logoColor=white)](https://learning.ccbp.in/profile/eb34e4b7-b739-49b0-9844-978964b93062)
+[![NxtWave Profile](https://img.shields.io/badge/NxtWave-249%2B_Problems_Solved-0075FF?style=for-the-badge&logo=databricks&logoColor=white)](https://learning.ccbp.in/profile/eb34e4b7-b739-49b0-9844-978964b93062)
 ![Activity](https://img.shields.io/badge/Activity_Days-150%2B-brightgreen?style=for-the-badge)
 
 </div>
@@ -332,9 +336,9 @@ All **19 public project repositories** on this account (plus this profile repo).
 | 🥇 | **1st Place** — Debugging Event, Brisk Pro 2025 |
 |---|---|
 | 🌟 | **NxtWave Top 100 Performer** — Twice |
-| 🎖️ | **Salesforce Agentforce Specialist** Certified |
-| 💼 | **Full Stack Developer Intern** @ Ament Capital (Feb–May 2026) |
-| 🔢 | **234+ DSA problems** solved · 150+ active learning days |
+| 🎖️ | **Salesforce Agentforce Specialist** (2025) · **MERN Full Stack** — Web Stack Academy (2024) |
+| 💼 | **3 Software Engineering Internships** — Quinite Technologies · SmaranAI · Ament Capital (Feb–May 2026) |
+| 🔢 | **249+ DSA problems** solved · 150+ active learning days |
 
 </div>
 
