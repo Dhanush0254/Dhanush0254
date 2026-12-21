@@ -38,7 +38,7 @@
 
 <br/>
 
-## 🚀 Featured Projects (Best Work First)
+## 🚀 Featured Projects
 
 > Start here — my **6 strongest full-stack, GenAI, and RAG systems**. Five of six include live deployed demos.
 
@@ -138,85 +138,10 @@ Aggregates 7 live news APIs with hyper-local filtering and NLP analysis.
 
 <br/>
 
-## 🌐 Live Deployments (Best First · Auto-Checked Daily)
+## 🗂️ Total Projects
 
-<!-- AUTO-LIVE:START -->
-<div align="center">
-
-![Total](https://img.shields.io/badge/Total_Live-13%2F13_Up-2EA043?style=for-the-badge) ![Vercel](https://img.shields.io/badge/Vercel-3%2F3_up-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-6%2F6_up-46E3B7?style=for-the-badge&logo=render&logoColor=black) ![Pages](https://img.shields.io/badge/Pages-3%2F3_up-222222?style=for-the-badge&logo=githubpages&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-1%2F1_up-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
-
-![Last Checked](https://img.shields.io/badge/Last_Checked-2026--12--21_21%3A13_UTC-58A6FF?style=flat-square)
-
-</div>
-
-> Ranked with strongest production apps first, auto-checked daily via GitHub Actions from every **public** repo's **About → Website** field.
-
-| # | Project | Platform | Overview | Status | Open |
-| :---: | --- | --- | --- | :---: | :---: |
-| 1 | **Portfolio** | Netlify | Personal developer portfolio website | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://dhanush-a.netlify.app/) |
-| 2 | [**BharatBuild**](https://github.com/Dhanush0254/BharatBuild) | Render | AI-powered Telangana construction marketplace (MERN + FastAPI) with mul… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://bharatbuild-client.onrender.com/) |
-| 3 | [**DocuMind-AI**](https://github.com/Dhanush0254/DocuMind-AI) | Render | 🧠 Chat with your documents using AI. Upload PDFs or images → ask questi… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://documind-frontend-suzg.onrender.com) |
-| 4 | [**ScanFeast-Main**](https://github.com/Dhanush0254/ScanFeast-Main) | Render | Full-stack MERN smart restaurant ordering system with QR digital menu,… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://scanfeast-main-1.onrender.com/) |
-| 5 | [**SmartNews**](https://github.com/Dhanush0254/SmartNews) | Vercel | Real-time global news aggregator combining 7 live APIs with 4-level loc… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://smart-news-nine.vercel.app) |
-| 6 | [**codeinsight-ai**](https://github.com/Dhanush0254/codeinsight-ai) | Render | AI-powered web code editor built with React, Node.js, and Google Gemini… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://codeinsight-ai-ezfb.onrender.com/) |
-| 7 | [**ALIP-Website**](https://github.com/Dhanush0254/ALIP-Website) | GitHub Pages | Marketing and project showcase website for ALIP (Adaptive Learning Inte… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Pages](https://img.shields.io/badge/Pages-222222?style=flat-square&logo=githubpages&logoColor=white)](https://dhanush0254.github.io/ALIP-Website/) |
-| 8 | [**Medical-AI**](https://github.com/Dhanush0254/Medical-AI) | Render | 🧬 Medical AI: An intelligent health diagnostics platform that uses OCR… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://medical-ai-fqnt.onrender.com) |
-| 9 | [**GradeCast-AI**](https://github.com/Dhanush0254/GradeCast-AI) | Render | A Flask and scikit-learn ML web app that predicts student grades and pa… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://gradecast-ai.onrender.com) |
-| 10 | [**Next-Gen-Learning-Dashboard**](https://github.com/Dhanush0254/Next-Gen-Learning-Dashboard) | Vercel | Next.js App Router student dashboard combining SSR Supabase data fetchi… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://next-gen-learning-dashboard-bay.vercel.app) |
-| 11 | [**Aurevia-One**](https://github.com/Dhanush0254/Aurevia-One) | Vercel | Frontend product concept demo for Aurevia One, an AI-guided beginner-to… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://aurevia-one-nu.vercel.app) |
-| 12 | [**itzfizz-scroll-animation**](https://github.com/Dhanush0254/itzfizz-scroll-animation) | GitHub Pages | High-performance scroll-driven hero animation demo built with TypeScrip… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Pages](https://img.shields.io/badge/Pages-222222?style=flat-square&logo=githubpages&logoColor=white)](https://dhanush0254.github.io/itzfizz-scroll-animation/) |
-| 13 | [**Airline-reservation**](https://github.com/Dhanush0254/Airline-reservation) | GitHub Pages | 🛫 Frontend-only airline booking system with reservation ID, payment sim… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Pages](https://img.shields.io/badge/Pages-222222?style=flat-square&logo=githubpages&logoColor=white)](https://dhanush0254.github.io/Airline-reservation/) |
-<!-- AUTO-LIVE:END -->
-
-<br/>
-
-## 🗂️ All Public Repositories (Ranked Best → Demos)
-
-Complete directory of all **19 public project repositories** (plus this profile repo), ordered by engineering depth and relevance for software & GenAI roles.
-
-### 🤖 Flagship AI, Agents & Full-Stack Systems
-| Rank | Repository | Stack | Overview | Live |
-| :---: | --- | --- | --- | :---: |
-| 1 | [**ALIP-Main**](https://github.com/Dhanush0254/ALIP-Main) | Python · FastAPI · React 19 | Semester-aware AI study OS (20-table DB, OCR, TF-IDF, pytest) | [Site](https://dhanush0254.github.io/ALIP-Website/) |
-| 2 | [**BharatBuild**](https://github.com/Dhanush0254/BharatBuild) | MERN · FastAPI · ML | Telangana construction marketplace with Gemini voice & `2dsphere` maps | [Live](https://bharatbuild-client.onrender.com/) |
-| 3 | [**DocuMind-AI**](https://github.com/Dhanush0254/DocuMind-AI) | React · Express · FastAPI · FAISS | 3-service RAG platform for PDF & image Q&A with citations | [Live](https://documind-frontend-suzg.onrender.com) |
-| 4 | [**ScanFeast-Main**](https://github.com/Dhanush0254/ScanFeast-Main) | MERN · Socket.IO | QR contactless ordering + live Kitchen Display System | [Live](https://scanfeast-main-1.onrender.com/) |
-| 5 | [**codeinsight-ai**](https://github.com/Dhanush0254/codeinsight-ai) | React · Node · Gemini | AI web code editor with in-browser JS/Python execution | [Live](https://codeinsight-ai-ezfb.onrender.com/) |
-| 6 | [**SmartNews**](https://github.com/Dhanush0254/SmartNews) | JS · Gemini · 7 APIs | 4-level location news aggregator with summaries & risk scoring | [Live](https://smart-news-nine.vercel.app) |
-| 7 | [**NeuroLearn**](https://github.com/Dhanush0254/NeuroLearn) | React · Node · Socket.IO · Gemini | Collaborative AI learning workspace (Gemini / Ollama, MIT) | — |
-| 8 | [**UPI-Fraud-Shield**](https://github.com/Dhanush0254/UPI-Fraud-Shield) | JS · MongoDB GridFS | Community UPI fraud checker, reporting & credibility scoring | — |
-| 9 | [**mirofish-gemini-groq**](https://github.com/Dhanush0254/mirofish-gemini-groq) | Python · Gemini · Groq | Swarm intelligence simulation adapted from MiroFish (AGPL-3.0) | — |
-| 10 | [**Smaran-AI**](https://github.com/Dhanush0254/Smaran-AI) | TypeScript · React 19 · Supabase | Full-stack app with auth & protected Edge APIs | — |
-
-### 📊 ML, Data & Product Apps
-| Repository | Stack | Overview | Live |
-| --- | --- | --- | :---: |
-| [**Medical-AI**](https://github.com/Dhanush0254/Medical-AI) | Python · OCR · ML | Medical report OCR + Diabetes, Heart & Anemia risk prediction | [Live](https://medical-ai-fqnt.onrender.com) |
-| [**GradeCast-AI**](https://github.com/Dhanush0254/GradeCast-AI) | Flask · scikit-learn | Predicts student final grades & pass probability | [Live](https://gradecast-ai.onrender.com) |
-| [**Next-Gen-Learning-Dashboard**](https://github.com/Dhanush0254/Next-Gen-Learning-Dashboard) | Next.js · Supabase · Framer | SSR student dashboard with Suspense & BentoGrid | [Live](https://next-gen-learning-dashboard-bay.vercel.app) |
-| [**sales-dashboard**](https://github.com/Dhanush0254/sales-dashboard) | Next.js 15 · TypeScript | Sales analytics dashboard using Atomic Design | — |
-| [**Aurevia-One**](https://github.com/Dhanush0254/Aurevia-One) | JavaScript · React | Concept demo: AI-guided investing ecosystem (mocked data) | [Live](https://aurevia-one-nu.vercel.app) |
-
-### 🎨 Frontend Showcase, Early Demos & Forks
-| Repository | Stack | Overview | Live |
-| --- | --- | --- | :---: |
-| [**ALIP-Website**](https://github.com/Dhanush0254/ALIP-Website) | React 18 · Vite · Framer | Showcase website for ALIP | [Live](https://dhanush0254.github.io/ALIP-Website/) |
-| [**itzfizz-scroll-animation**](https://github.com/Dhanush0254/itzfizz-scroll-animation) | TypeScript | Scroll-driven hero animation demo | [Live](https://dhanush0254.github.io/itzfizz-scroll-animation/) |
-| [**Airline-reservation**](https://github.com/Dhanush0254/Airline-reservation) | HTML · CSS · JS | Frontend airline booking flow with payment sim & QR ticket | [Live](https://dhanush0254.github.io/Airline-reservation/) |
-| [**Sanjeeeveni**](https://github.com/Dhanush0254/Sanjeeeveni) *(fork)* | Python · Whisper · Flutter | Fork of AERO — AI Emergency Response Orchestrator | — |
-
-<details>
-<summary><b>🎮 Game Projects (click to expand)</b></summary>
-
-<br/>
-
-| Game | Description | Status | Stack |
-|------|-------------|--------|-------|
-| **Linked Escape** | Dark atmospheric LAN co-op platformer · chain physics mechanic · inspired by Limbo & Inside | 🔨 In Progress | Godot 4 · GDScript · Android |
-| **Sword Fight** | Cinematic 2D action platformer with narrative arc | 🔨 In Progress | Godot 4 · GDScript |
-| **DBZ Fighters** | 2D Android fighting game | ✅ Complete | Java · Android Studio |
-
-</details>
+<!-- AUTO-PROJECTS:START -->
+<!-- AUTO-PROJECTS:END -->
 
 <br/>
 
@@ -334,20 +259,18 @@ Complete directory of all **19 public project repositories** (plus this profile 
 
 <br/>
 
-## 🆕 Recently Updated
+<details>
+<summary><b>🎮 Game Projects (click to expand)</b></summary>
 
-<!-- AUTO-RECENT:START -->
-> Automatically updated daily with the latest public repositories pushed on this account.
+<br/>
 
-| Repository | Updated | Stack | Description | Live |
-| --- | :---: | :---: | --- | :---: |
-| [**mirofish-gemini-groq**](https://github.com/Dhanush0254/mirofish-gemini-groq) | `2026-12-21` | `Python` | Swarm intelligence simulation and prediction engine adapted from MiroFish to run wit… | — |
-| [**Airline-reservation**](https://github.com/Dhanush0254/Airline-reservation) | `2026-12-21` | `HTML` | 🛫 Frontend-only airline booking system with reservation ID, payment simulation, and… | [![Pages](https://img.shields.io/badge/Pages-222222?style=flat-square&logo=githubpages&logoColor=white)](https://dhanush0254.github.io/Airline-reservation/) |
-| [**sales-dashboard**](https://github.com/Dhanush0254/sales-dashboard) | `2026-12-21` | `TypeScript` | Sales Dashboard using Next.js 15 and Atomic Design | — |
-| [**GradeCast-AI**](https://github.com/Dhanush0254/GradeCast-AI) | `2026-12-21` | `CSS` | A Flask and scikit-learn ML web app that predicts student grades and pass probabilit… | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://gradecast-ai.onrender.com) |
-| [**Medical-AI**](https://github.com/Dhanush0254/Medical-AI) | `2026-12-21` | `Python` | 🧬 Medical AI: An intelligent health diagnostics platform that uses OCR and Machine L… | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://medical-ai-fqnt.onrender.com) |
-| [**codeinsight-ai**](https://github.com/Dhanush0254/codeinsight-ai) | `2026-12-21` | `JavaScript` | AI-powered web code editor built with React, Node.js, and Google Gemini AI for code… | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://codeinsight-ai-ezfb.onrender.com/) |
-<!-- AUTO-RECENT:END -->
+| Game | Description | Status | Stack |
+|------|-------------|--------|-------|
+| **Linked Escape** | Dark atmospheric LAN co-op platformer · chain physics mechanic · inspired by Limbo & Inside | 🔨 In Progress | Godot 4 · GDScript · Android |
+| **Sword Fight** | Cinematic 2D action platformer with narrative arc | 🔨 In Progress | Godot 4 · GDScript |
+| **DBZ Fighters** | 2D Android fighting game | ✅ Complete | Java · Android Studio |
+
+</details>
 
 <br/>
 
