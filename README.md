@@ -141,6 +141,37 @@ Aggregates 7 live news APIs with hyper-local filtering and NLP analysis.
 ## 🗂️ Total Projects
 
 <!-- AUTO-PROJECTS:START -->
+<div align="center">
+
+![Total Live](https://img.shields.io/badge/Total_Live-13%2F13_Up-2EA043?style=for-the-badge) ![Vercel](https://img.shields.io/badge/Vercel-3%2F3_up-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-6%2F6_up-46E3B7?style=for-the-badge&logo=render&logoColor=black) ![Pages](https://img.shields.io/badge/Pages-3%2F3_up-222222?style=for-the-badge&logo=githubpages&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-1%2F1_up-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+
+![Last Checked](https://img.shields.io/badge/Last_Checked-2026--12--21_21%3A15_UTC-58A6FF?style=flat-square)
+
+</div>
+
+> **19 public projects** ranked best first (+ [Portfolio](https://dhanush-a.netlify.app/) on Netlify). Live status & counts are auto-checked daily via GitHub Actions.
+
+| # | Project | Stack | Overview | Status | Live |
+| :---: | --- | --- | --- | :---: | :---: |
+| 1 | [**ALIP-Main**](https://github.com/Dhanush0254/ALIP-Main) | Python · FastAPI · React 19 | ALIP (Adaptive Learning Intelligence Platform): semester-aware AI learning… | — | — |
+| 2 | [**BharatBuild**](https://github.com/Dhanush0254/BharatBuild) | MERN · FastAPI · ML | AI-powered Telangana construction marketplace (MERN + FastAPI) with multili… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://bharatbuild-client.onrender.com/) |
+| 3 | [**DocuMind-AI**](https://github.com/Dhanush0254/DocuMind-AI) | React · Express · FastAPI · FAISS | 🧠 Chat with your documents using AI. Upload PDFs or images → ask questions… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://documind-frontend-suzg.onrender.com) |
+| 4 | [**ScanFeast-Main**](https://github.com/Dhanush0254/ScanFeast-Main) | MERN · Socket.IO | Full-stack MERN smart restaurant ordering system with QR digital menu, real… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://scanfeast-main-1.onrender.com/) |
+| 5 | [**codeinsight-ai**](https://github.com/Dhanush0254/codeinsight-ai) | React · Node · Gemini | AI-powered web code editor built with React, Node.js, and Google Gemini AI… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://codeinsight-ai-ezfb.onrender.com/) |
+| 6 | [**SmartNews**](https://github.com/Dhanush0254/SmartNews) | JS · Gemini · 7 APIs | Real-time global news aggregator combining 7 live APIs with 4-level locatio… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://smart-news-nine.vercel.app) |
+| 7 | [**NeuroLearn**](https://github.com/Dhanush0254/NeuroLearn) | React · Node · Gemini · Ollama | AI-powered collaborative learning platform and cognitive workspace combinin… | — | — |
+| 8 | [**UPI-Fraud-Shield**](https://github.com/Dhanush0254/UPI-Fraud-Shield) | JS · MongoDB GridFS | Community-driven platform to detect and report UPI fraud with risk scoring,… | — | — |
+| 9 | [**mirofish-gemini-groq**](https://github.com/Dhanush0254/mirofish-gemini-groq) | Python · Gemini · Groq | Swarm intelligence simulation and prediction engine adapted from MiroFish t… | — | — |
+| 10 | [**Smaran-AI**](https://github.com/Dhanush0254/Smaran-AI) | TS · React 19 · Supabase | Full-stack web application built with React 19, Vite, Tailwind CSS, and Sup… | — | — |
+| 11 | [**Medical-AI**](https://github.com/Dhanush0254/Medical-AI) | Python · OCR · ML | 🧬 Medical AI: An intelligent health diagnostics platform that uses OCR and… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://medical-ai-fqnt.onrender.com) |
+| 12 | [**GradeCast-AI**](https://github.com/Dhanush0254/GradeCast-AI) | Flask · scikit-learn | A Flask and scikit-learn ML web app that predicts student grades and pass p… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://gradecast-ai.onrender.com) |
+| 13 | [**Next-Gen-Learning-Dashboard**](https://github.com/Dhanush0254/Next-Gen-Learning-Dashboard) | Next.js · Supabase · Framer | Next.js App Router student dashboard combining SSR Supabase data fetching w… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://next-gen-learning-dashboard-bay.vercel.app) |
+| 14 | [**sales-dashboard**](https://github.com/Dhanush0254/sales-dashboard) | Next.js 15 · TypeScript | Sales Dashboard using Next.js 15 and Atomic Design | — | — |
+| 15 | [**Aurevia-One**](https://github.com/Dhanush0254/Aurevia-One) | React · JS | Frontend product concept demo for Aurevia One, an AI-guided beginner-to-exp… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://aurevia-one-nu.vercel.app) |
+| 16 | [**ALIP-Website**](https://github.com/Dhanush0254/ALIP-Website) | React 18 · Vite · Framer | Marketing and project showcase website for ALIP (Adaptive Learning Intellig… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Pages](https://img.shields.io/badge/Pages-222222?style=flat-square&logo=githubpages&logoColor=white)](https://dhanush0254.github.io/ALIP-Website/) |
+| 17 | [**itzfizz-scroll-animation**](https://github.com/Dhanush0254/itzfizz-scroll-animation) | TypeScript | High-performance scroll-driven hero animation demo built with TypeScript, f… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Pages](https://img.shields.io/badge/Pages-222222?style=flat-square&logo=githubpages&logoColor=white)](https://dhanush0254.github.io/itzfizz-scroll-animation/) |
+| 18 | [**Airline-reservation**](https://github.com/Dhanush0254/Airline-reservation) | HTML · CSS · JS | 🛫 Frontend-only airline booking system with reservation ID, payment simulat… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Pages](https://img.shields.io/badge/Pages-222222?style=flat-square&logo=githubpages&logoColor=white)](https://dhanush0254.github.io/Airline-reservation/) |
+| 19 | [**Sanjeeeveni**](https://github.com/Dhanush0254/Sanjeeeveni) *(fork)* | Python · Whisper · Flutter | Fork of AERO (AI Emergency Response Orchestrator) featuring multilingual sp… | — | — |
 <!-- AUTO-PROJECTS:END -->
 
 <br/>
