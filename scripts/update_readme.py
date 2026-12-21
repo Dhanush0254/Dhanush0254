@@ -11,6 +11,24 @@ OWNER = os.environ.get("GITHUB_OWNER", "Dhanush0254")
 PORTFOLIO_URL = "https://dhanush-a.netlify.app/"
 README_PATH = Path("README.md")
 
+# Recruiter-first ranking: strongest production/AI/full-stack apps stay at the top
+PRIORITY_ORDER = [
+    "Portfolio",
+    "BharatBuild",
+    "DocuMind-AI",
+    "ScanFeast-Main",
+    "SmartNews",
+    "codeinsight-ai",
+    "ALIP-Website",
+    "Medical-AI",
+    "GradeCast-AI",
+    "Next-Gen-Learning-Dashboard",
+    "Aurevia-One",
+    "itzfizz-scroll-animation",
+    "Airline-reservation",
+]
+PRIORITY_INDEX = {name.lower(): idx for idx, name in enumerate(PRIORITY_ORDER)}
+
 
 def fetch_public_repos() -> list[dict]:
     url = f"https://api.github.com/users/{OWNER}/repos?per_page=100&type=owner&sort=pushed"
@@ -53,8 +71,8 @@ def platform_badge(platform: str, url: str) -> str:
     return f"[![{label}](https://img.shields.io/badge/{label}-{color}?style=flat-square{logo_part})]({url})"
 
 
-def check_url_status(entry: tuple[str, str, str, str]) -> dict:
-    name, plat, url, desc = entry
+def check_url_status(entry: tuple[str, str, str, str, str]) -> dict:
+    name, plat, url, desc, pushed_at = entry
     req = urllib.request.Request(
         url,
         method="GET",
@@ -65,18 +83,18 @@ def check_url_status(entry: tuple[str, str, str, str]) -> dict:
         with urllib.request.urlopen(req, timeout=timeout_s) as resp:
             code = resp.status
             if 200 <= code < 400:
-                return {"name": name, "plat": plat, "url": url, "desc": desc, "label": "Online", "color": "2EA043", "up": True}
-            return {"name": name, "plat": plat, "url": url, "desc": desc, "label": f"HTTP {code}", "color": "D29922", "up": False}
+                return {"name": name, "plat": plat, "url": url, "desc": desc, "pushed_at": pushed_at, "label": "Online", "color": "2EA043", "up": True}
+            return {"name": name, "plat": plat, "url": url, "desc": desc, "pushed_at": pushed_at, "label": f"HTTP {code}", "color": "D29922", "up": False}
     except urllib.error.HTTPError as e:
         if e.code in (401, 403, 429):
-            return {"name": name, "plat": plat, "url": url, "desc": desc, "label": "Reachable", "color": "9E6A03", "up": True}
+            return {"name": name, "plat": plat, "url": url, "desc": desc, "pushed_at": pushed_at, "label": "Reachable", "color": "9E6A03", "up": True}
         if e.code in (502, 503, 504) and plat == "Render":
-            return {"name": name, "plat": plat, "url": url, "desc": desc, "label": "Sleeping", "color": "D29922", "up": False}
-        return {"name": name, "plat": plat, "url": url, "desc": desc, "label": f"HTTP {e.code}", "color": "DA3633", "up": False}
+            return {"name": name, "plat": plat, "url": url, "desc": desc, "pushed_at": pushed_at, "label": "Sleeping", "color": "D29922", "up": False}
+        return {"name": name, "plat": plat, "url": url, "desc": desc, "pushed_at": pushed_at, "label": f"HTTP {e.code}", "color": "DA3633", "up": False}
     except Exception:
         if plat == "Render":
-            return {"name": name, "plat": plat, "url": url, "desc": desc, "label": "Sleeping", "color": "D29922", "up": False}
-        return {"name": name, "plat": plat, "url": url, "desc": desc, "label": "Offline", "color": "DA3633", "up": False}
+            return {"name": name, "plat": plat, "url": url, "desc": desc, "pushed_at": pushed_at, "label": "Sleeping", "color": "D29922", "up": False}
+        return {"name": name, "plat": plat, "url": url, "desc": desc, "pushed_at": pushed_at, "label": "Offline", "color": "DA3633", "up": False}
 
 
 def status_badge(label: str, color: str) -> str:
@@ -99,21 +117,26 @@ def count_badge(label: str, count: int, total_up: int, color: str, logo: str = "
 
 
 def build_live_section(repos: list[dict]) -> str:
-    raw_entries = [("Portfolio", "Netlify", PORTFOLIO_URL, "Personal developer portfolio website")]
+    raw_entries = [("Portfolio", "Netlify", PORTFOLIO_URL, "Personal developer portfolio website", "9999-12-31")]
     for r in repos:
         home = (r.get("homepage") or "").strip()
         if not home or not home.startswith(("http://", "https://")):
             continue
         plat = detect_platform(home)
-        raw_entries.append((r["name"], plat, home, truncate(r.get("description") or "", 72)))
+        raw_entries.append((r["name"], plat, home, truncate(r.get("description") or "", 72), r.get("pushed_at") or ""))
 
-    order = {"Vercel": 0, "Render": 1, "GitHub Pages": 2, "Netlify": 3, "Other": 4}
-    raw_entries.sort(key=lambda x: (order.get(x[1], 9), x[0].lower()))
+    # Sort best/flagship projects first; any newly added future live projects appear right after by newest push
+    raw_entries.sort(
+        key=lambda x: (
+            PRIORITY_INDEX.get(x[0].lower(), len(PRIORITY_ORDER)),
+            "" if x[0].lower() in PRIORITY_INDEX else f"~{x[4]}",
+            x[0].lower(),
+        )
+    )
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as ex:
         results = list(ex.map(check_url_status, raw_entries))
 
-    # Counts per platform
     plat_counts: dict[str, tuple[int, int]] = {}
     for plat in ("Vercel", "Render", "GitHub Pages", "Netlify", "Other"):
         subset = [x for x in results if x["plat"] == plat]
@@ -149,15 +172,15 @@ def build_live_section(repos: list[dict]) -> str:
         "",
         "</div>",
         "",
-        "> Auto-checked daily via GitHub Actions from every **public** repo's **About → Website** field. Set a Vercel, Render, GitHub Pages, or Netlify URL on any public repo and it appears here with live status automatically.",
+        "> Ranked with strongest production apps first, auto-checked daily via GitHub Actions from every **public** repo's **About → Website** field.",
         "",
-        "| Project | Platform | Overview | Status | Open |",
-        "| --- | --- | --- | :---: | :---: |",
+        "| # | Project | Platform | Overview | Status | Open |",
+        "| :---: | --- | --- | --- | :---: | :---: |",
     ]
-    for item in results:
+    for idx, item in enumerate(results, 1):
         proj_cell = "**Portfolio**" if item["name"] == "Portfolio" else f"[**{item['name']}**](https://github.com/{OWNER}/{item['name']})"
         lines.append(
-            f"| {proj_cell} | {item['plat']} | {item['desc']} | {status_badge(item['label'], item['color'])} | {platform_badge(item['plat'], item['url'])} |"
+            f"| {idx} | {proj_cell} | {item['plat']} | {item['desc']} | {status_badge(item['label'], item['color'])} | {platform_badge(item['plat'], item['url'])} |"
         )
     return "\n".join(lines)
 
