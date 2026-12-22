@@ -143,9 +143,9 @@ Aggregates 7 live news APIs with hyper-local filtering and NLP analysis.
 <!-- AUTO-PROJECTS:START -->
 <div align="center">
 
-![Total Live](https://img.shields.io/badge/Total_Live-13%2F13_Up-2EA043?style=for-the-badge) ![Vercel](https://img.shields.io/badge/Vercel-3%2F3_up-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-6%2F6_up-46E3B7?style=for-the-badge&logo=render&logoColor=black) ![Pages](https://img.shields.io/badge/Pages-3%2F3_up-222222?style=for-the-badge&logo=githubpages&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-1%2F1_up-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+![Total Live](https://img.shields.io/badge/Total_Live-12%2F13_Up-D29922?style=for-the-badge) ![Vercel](https://img.shields.io/badge/Vercel-3%2F3_up-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-5%2F6_up-46E3B7?style=for-the-badge&logo=render&logoColor=black) ![Pages](https://img.shields.io/badge/Pages-3%2F3_up-222222?style=for-the-badge&logo=githubpages&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-1%2F1_up-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
-![Last Checked](https://img.shields.io/badge/Last_Checked-2026--12--21_21%3A15_UTC-58A6FF?style=flat-square)
+![Last Checked](https://img.shields.io/badge/Last_Checked-2026--12--22_10%3A38_UTC-58A6FF?style=flat-square)
 
 </div>
 
@@ -164,7 +164,7 @@ Aggregates 7 live news APIs with hyper-local filtering and NLP analysis.
 | 9 | [**mirofish-gemini-groq**](https://github.com/Dhanush0254/mirofish-gemini-groq) | Python · Gemini · Groq | Swarm intelligence simulation and prediction engine adapted from MiroFish t… | — | — |
 | 10 | [**Smaran-AI**](https://github.com/Dhanush0254/Smaran-AI) | TS · React 19 · Supabase | Full-stack web application built with React 19, Vite, Tailwind CSS, and Sup… | — | — |
 | 11 | [**Medical-AI**](https://github.com/Dhanush0254/Medical-AI) | Python · OCR · ML | 🧬 Medical AI: An intelligent health diagnostics platform that uses OCR and… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://medical-ai-fqnt.onrender.com) |
-| 12 | [**GradeCast-AI**](https://github.com/Dhanush0254/GradeCast-AI) | Flask · scikit-learn | A Flask and scikit-learn ML web app that predicts student grades and pass p… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://gradecast-ai.onrender.com) |
+| 12 | [**GradeCast-AI**](https://github.com/Dhanush0254/GradeCast-AI) | Flask · scikit-learn | A Flask and scikit-learn ML web app that predicts student grades and pass p… | ![Sleeping](https://img.shields.io/badge/Sleeping-D29922?style=flat-square) | [![Render](https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black)](https://gradecast-ai.onrender.com) |
 | 13 | [**Next-Gen-Learning-Dashboard**](https://github.com/Dhanush0254/Next-Gen-Learning-Dashboard) | Next.js · Supabase · Framer | Next.js App Router student dashboard combining SSR Supabase data fetching w… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://next-gen-learning-dashboard-bay.vercel.app) |
 | 14 | [**sales-dashboard**](https://github.com/Dhanush0254/sales-dashboard) | Next.js 15 · TypeScript | Sales Dashboard using Next.js 15 and Atomic Design | — | — |
 | 15 | [**Aurevia-One**](https://github.com/Dhanush0254/Aurevia-One) | React · JS | Frontend product concept demo for Aurevia One, an AI-guided beginner-to-exp… | ![Online](https://img.shields.io/badge/Online-2EA043?style=flat-square) | [![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)](https://aurevia-one-nu.vercel.app) |
