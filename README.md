@@ -145,7 +145,7 @@ Aggregates 7 live news APIs with hyper-local filtering and NLP analysis.
 
 ![Total Live](https://img.shields.io/badge/Total_Live-12%2F13_Up-D29922?style=for-the-badge) ![Vercel](https://img.shields.io/badge/Vercel-3%2F3_up-000000?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-6%2F7_up-46E3B7?style=for-the-badge&logo=render&logoColor=black) ![Pages](https://img.shields.io/badge/Pages-2%2F2_up-222222?style=for-the-badge&logo=githubpages&logoColor=white) ![Netlify](https://img.shields.io/badge/Netlify-1%2F1_up-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
-![Last Checked](https://img.shields.io/badge/Last_Checked-2026--12--25_10%3A57_UTC-58A6FF?style=flat-square)
+![Last Checked](https://img.shields.io/badge/Last_Checked-2026--12--26_10%3A28_UTC-58A6FF?style=flat-square)
 
 </div>
 
